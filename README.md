@@ -1,0 +1,2 @@
+# spinimal
+spinimal
